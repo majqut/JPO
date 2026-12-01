@@ -3,7 +3,7 @@
 #include <fstream>
 
 class Cypher{
-public:
+private:
 
 
     virtual std::string encryption(const std::string& text) const = 0;
