@@ -1,5 +1,8 @@
 #include <iostream>
+#include "../hpp/Cypher.hpp"
 
 int main(){
-    std::cout<<"Hello World!"<<std::endl;
+    Cypher szyfr;
+    
+    szyfr.fileencryption("D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\a.txt", "D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\b.txt");
 }
