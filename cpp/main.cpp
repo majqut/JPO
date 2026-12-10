@@ -1,8 +1,8 @@
 #include <iostream>
-#include "../hpp/Cypher.hpp"
+#include "../hpp/Caesar.hpp"
 
 int main(){
-    Cypher szyfr;
+    Caesar cezar(3,"");
     
-    szyfr.fileencryption("D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\a.txt", "D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\b.txt");
+    cezar.fileencryption("D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\a.txt", "D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\b.txt");
 }
