@@ -6,10 +6,9 @@
 class Caesar:public Shift{
 private:
     int m_shift;
-    std::string m_key;
 public:
     using Cypher::fileencryption;
-    Caesar(int a, std::string b):m_shift(a){};
+    Caesar(int a):m_shift(a){};
 
     std::string encryption(const std::string& text) const override {
         std::string result = text;
