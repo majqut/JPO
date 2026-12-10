@@ -1,9 +1,10 @@
 #include <iostream>
 #include "../hpp/Caesar.hpp"
+#include "../hpp/Vinegere.hpp"
 
 int main(){
-    Caesar cezar(3);
+    Vigenere cezar("pies");
     
 
-    cezar.fileencryption("D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\a.txt", "D:\\STUDIA\\SEMESTR 5\\OBIEKTOWKA\\PROJEKT\\b.txt");
+    cezar.filedecryption("../a.txt", "../b.txt");
 }

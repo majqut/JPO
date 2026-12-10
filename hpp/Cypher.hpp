@@ -18,6 +18,12 @@ protected:
         writefile(writepath, code);
     }
 
+    void filedecryption(const std::string& readpath, const std::string& writepath) const {
+        std::string text = uploadfile(readpath);
+        std::string code = decryption(text);
+        writefile(writepath, code);
+    }
+
     std::string uploadfile(const std::string& readpath) const {
         std::ifstream myfile(readpath);
         return std::string(
