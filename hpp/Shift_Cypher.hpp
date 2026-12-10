@@ -3,15 +3,30 @@
 
 class Shift:public Cypher{
 protected:
-    char shiftLetter(char letter, int shift_Number) {
+    char shiftLetter(char letter, int shift_Number) const {
         int offset = ((shift_Number % 26)+26) % 26;
 
         if (letter>='a' && letter<='z') {
-            return letter + offset - 'z' + 'a';
+            int pos = offset + letter;
+            if (pos>'z'){
+                pos -= 26;
+            }
+            if (pos<'a'){
+                pos +=26;
+            }
+            return pos;
         }
         if (letter>='A' && letter<='Z') {
-            return letter + offset - 'Z' + 'A';
+            int pos = offset + letter;
+            if (pos>'Z'){
+                pos -= 26;
+            }
+            if (pos<'A'){
+                pos +=  26;
+            }
+            return pos;
         }
+        return letter;
 
     }
 
